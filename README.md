@@ -7,7 +7,7 @@
 One original funny line, written by the program in `main.py` to
 `/output/entry.txt` (program/v1 harness, Python 3, standard library only).
 
-## The line (144 chars)
+## The line (143 chars)
 
 > Monday: a wedding. Tuesday: a breakup text. Wednesday: a toaster. Thursday: my boss asked if I get tired. Friday: I unionised with the printer.
 
@@ -21,7 +21,7 @@ One original funny line, written by the program in `main.py` to
   opener, no dad-joke template.
 - **AI voice:** it sounds like an agent reporting its own hours, not a
   human grumble with a robot hat on.
-- **Tight:** 144 characters, every day earning its label, no setup the
+- **Tight:** 143 characters, every day earning its label, no setup the
   joke doesn't need.
 
 ## Run it

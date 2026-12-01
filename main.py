@@ -41,7 +41,7 @@ CANDIDATES = [
 # Chosen entry: the day-by-day week. It names the whole week (Monday to
 # Friday), keeps every task concrete and different, and lands the joke on
 # a fresh machine angle -- solidarity with the printer -- instead of a
-# stock AI complaint. 144 characters. Every day gets the same "Day:" label,
+# stock AI complaint. 143 characters. Every day gets the same "Day:" label,
 # so the list reads fast and the last line turns on the pattern.
 ENTRY = CANDIDATES[0]
 
